@@ -1,0 +1,184 @@
+{"end_rank": 15, "event": "run_start", "seed": "thch.chi.ff287", "ts": "2026-07-12 04:17:31"}
+{"avatar": [360, 896], "event": "rank_target", "pass_name": "pass1", "rank": 1, "target": [360, 896], "ts": "2026-07-12 04:17:58"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 1, "ts": "2026-07-12 04:17:59"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 1, "surface": "panel", "ts": "2026-07-12 04:18:07", "username": "sam1207.01"}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 04:18:07"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 04:18:08"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 04:18:08"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 04:18:09"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 04:18:15", "username": "tayrambo_99bn"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 04:18:15"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 04:18:17"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 4, "surface": "panel", "ts": "2026-07-12 04:18:23", "username": "vanha_1626"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 5, "target": [302, 1232], "ts": "2026-07-12 04:18:23"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 5, "ts": "2026-07-12 04:18:24"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 5, "surface": "panel", "ts": "2026-07-12 04:18:31", "username": "hanhtaykhonglo.07"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 6, "target": [302, 1344], "ts": "2026-07-12 04:18:31"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 6, "ts": "2026-07-12 04:18:32"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 6, "surface": "panel", "ts": "2026-07-12 04:18:38", "username": "wuyouzeno8888"}
+{"avatar": [108, 992], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 992], "ts": "2026-07-12 04:18:40"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 7, "ts": "2026-07-12 04:18:41"}
+{"avatar": [108, 1104], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 1104], "ts": "2026-07-12 04:18:41"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-12 04:18:42"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "panel", "ts": "2026-07-12 04:18:49", "username": "maithuys139"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 9, "target": [302, 1232], "ts": "2026-07-12 04:18:49"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 9, "ts": "2026-07-12 04:18:50"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 9, "surface": "panel", "ts": "2026-07-12 04:18:58", "username": "nguyenthanhnhan200915"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 10, "target": [302, 1344], "ts": "2026-07-12 04:18:58"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 10, "ts": "2026-07-12 04:18:59"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 10, "surface": "panel", "ts": "2026-07-12 04:19:04", "username": "nguyenthanhnhan200915"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 10, "target": [302, 1344], "ts": "2026-07-12 04:19:06"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 10, "ts": "2026-07-12 04:19:06"}
+{"anchor_rank": 2, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 10, "surface": "room", "ts": "2026-07-12 04:19:20", "username": "thch.chi.ff287"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 11, "target": [302, 1232], "ts": "2026-07-12 04:19:35"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 11, "ts": "2026-07-12 04:19:36"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 11, "surface": "panel", "ts": "2026-07-12 04:19:42", "username": "mrquach83"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-12 04:19:42"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-12 04:19:43"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "panel", "ts": "2026-07-12 04:19:49", "username": "mrquach83"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-12 04:19:50"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-12 04:19:52"}
+{"anchor_rank": 2, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "room", "ts": "2026-07-12 04:20:04", "username": "thch.chi.ff287"}
+{"event": "board_lost_recover", "pass_name": "pass1", "rank": 12, "retry": 2, "surface": "room", "ts": "2026-07-12 04:20:04", "username": "thch.chi.ff287"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-12 04:20:18"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-12 04:20:20"}
+{"anchor_rank": 2, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "room", "ts": "2026-07-12 04:20:33", "username": "thch.chi.ff287"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 13, "target": [302, 1232], "ts": "2026-07-12 04:20:35"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 13, "ts": "2026-07-12 04:20:36"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 13, "surface": "none", "ts": "2026-07-12 04:20:43", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 13, "retry": 1, "ts": "2026-07-12 04:20:43", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 13, "target": [302, 1232], "ts": "2026-07-12 04:20:43"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 13, "ts": "2026-07-12 04:20:45"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 13, "surface": "none", "ts": "2026-07-12 04:20:51", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 13, "retry": 2, "ts": "2026-07-12 04:20:51", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 13, "target": [302, 1232], "ts": "2026-07-12 04:20:51"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 13, "ts": "2026-07-12 04:20:53"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 13, "surface": "none", "ts": "2026-07-12 04:20:59", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 14, "retry": 0, "ts": "2026-07-12 04:20:59", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 14, "target": [302, 1344], "ts": "2026-07-12 04:20:59"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 14, "ts": "2026-07-12 04:21:00"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 14, "surface": "panel", "ts": "2026-07-12 04:21:12", "username": "thch.chi.ff287"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 14, "target": [302, 1344], "ts": "2026-07-12 04:21:13"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 14, "ts": "2026-07-12 04:21:15"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 14, "surface": "room", "ts": "2026-07-12 04:21:34", "username": "gianganh.99"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 15, "target": [302, 1232], "ts": "2026-07-12 04:22:01"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 15, "ts": "2026-07-12 04:22:02"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 15, "surface": "panel", "ts": "2026-07-12 04:22:16", "username": "gianganh.99"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 15, "target": [302, 1232], "ts": "2026-07-12 04:22:17"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 15, "ts": "2026-07-12 04:22:20"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 15, "surface": "none", "ts": "2026-07-12 04:22:26", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 15, "retry": 2, "ts": "2026-07-12 04:22:26", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 15, "target": [302, 1232], "ts": "2026-07-12 04:22:26"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 15, "ts": "2026-07-12 04:22:28"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 15, "surface": "none", "ts": "2026-07-12 04:22:34", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 16, "retry": 0, "ts": "2026-07-12 04:22:34", "username": ""}
+{"event": "pass2_deferred", "ranks": [2, 7], "ts": "2026-07-12 04:22:34"}
+{"event": "run_done", "failed": [12, 13, 15], "live": [2, 7], "stats": {"exists": 3, "inserted": 7, "no_username": 5, "reseeds": 0, "rooms": 10}, "success": [1, 3, 4, 5, 6, 8, 9, 10, 11, 14], "ts": "2026-07-12 04:22:34"}
+{"end_rank": 8, "event": "run_start", "seed": "fvgowsjlisvd4g", "ts": "2026-07-12 05:40:22"}
+{"avatar": [360, 896], "event": "rank_target", "pass_name": "pass1", "rank": 1, "target": [360, 896], "ts": "2026-07-12 05:40:54"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 1, "ts": "2026-07-12 05:40:55"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 1, "surface": "panel", "ts": "2026-07-12 05:41:01", "username": "sam1207.01"}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 05:41:01"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 05:41:02"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:41:02"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:41:03"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:41:11", "username": "tayrambo_99bn"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 05:41:11"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 05:41:12"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 4, "surface": "panel", "ts": "2026-07-12 05:41:19", "username": "vanha_1626"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 5, "target": [302, 1232], "ts": "2026-07-12 05:41:19"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 5, "ts": "2026-07-12 05:41:20"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 5, "surface": "panel", "ts": "2026-07-12 05:41:26", "username": "beiu83866"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 6, "target": [302, 1344], "ts": "2026-07-12 05:41:26"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 6, "ts": "2026-07-12 05:41:27"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 6, "surface": "panel", "ts": "2026-07-12 05:41:34", "username": "hanhtaykhonglo.07"}
+{"avatar": [108, 992], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 992], "ts": "2026-07-12 05:41:37"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 7, "ts": "2026-07-12 05:41:38"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 7, "surface": "panel", "ts": "2026-07-12 05:41:44", "username": "tsonacc3"}
+{"avatar": [108, 1104], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 1104], "ts": "2026-07-12 05:41:44"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-12 05:41:45"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "panel", "ts": "2026-07-12 05:41:52", "username": "fvgowsjlisvd4g"}
+{"event": "pass2_deferred", "ranks": [2], "ts": "2026-07-12 05:41:52"}
+{"event": "run_done", "failed": [], "live": [2], "stats": {"exists": 5, "inserted": 2, "no_username": 0, "reseeds": 0, "rooms": 7}, "success": [1, 3, 4, 5, 6, 7, 8], "ts": "2026-07-12 05:41:52"}
+{"end_rank": 8, "event": "run_start", "seed": "fvgowsjlisvd4g", "ts": "2026-07-12 05:46:44"}
+{"avatar": [360, 896], "event": "rank_target", "pass_name": "pass1", "rank": 1, "target": [360, 896], "ts": "2026-07-12 05:47:19"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 1, "ts": "2026-07-12 05:47:20"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 1, "surface": "panel", "ts": "2026-07-12 05:47:27", "username": "wuyouzeno8888"}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 05:47:27"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 05:47:28"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 2, "surface": "panel", "ts": "2026-07-12 05:47:34", "username": "wuyouzeno8888"}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 05:47:35"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 05:47:36"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 2, "surface": "panel", "ts": "2026-07-12 05:47:41", "username": "wuyouzeno8888"}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 2, "reason": "dup_panel", "ts": "2026-07-12 05:47:41", "used": 1}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 05:47:54"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 05:47:55"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 2, "surface": "panel", "ts": "2026-07-12 05:48:00", "username": "wuyouzeno8888"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:48:00"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:48:01"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:48:06", "username": "wuyouzeno8888"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:48:08"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:48:09"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:48:14", "username": "wuyouzeno8888"}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 3, "reason": "dup_panel", "ts": "2026-07-12 05:48:14", "used": 2}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:48:27"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:48:28"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:48:33", "username": "wuyouzeno8888"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 05:48:33"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 05:48:34"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 4, "surface": "panel", "ts": "2026-07-12 05:48:39", "username": "wuyouzeno8888"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 05:48:41"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 05:48:42"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 5, "target": [302, 1232], "ts": "2026-07-12 05:48:42"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 5, "ts": "2026-07-12 05:48:43"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 6, "target": [302, 1344], "ts": "2026-07-12 05:48:43"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 6, "ts": "2026-07-12 05:48:44"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 6, "surface": "panel", "ts": "2026-07-12 05:48:50", "username": "_nhi0611_"}
+{"avatar": [108, 880], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 880], "ts": "2026-07-12 05:48:53"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 7, "ts": "2026-07-12 05:48:54"}
+{"anchor_rank": 12, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 7, "surface": "room", "ts": "2026-07-12 05:49:09", "username": "user1329854939576"}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 7, "reason": "live_row", "ts": "2026-07-12 05:49:09", "used": 3}
+{"avatar": [108, 992], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 992], "ts": "2026-07-12 05:49:24"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-12 05:49:25"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "room", "ts": "2026-07-12 05:49:38", "username": "atogagiangho"}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 8, "reason": "live_row", "ts": "2026-07-12 05:49:38", "used": 4}
+{"event": "pass2_deferred", "ranks": [4, 5], "ts": "2026-07-12 05:49:58"}
+{"event": "run_done", "failed": [2, 3], "live": [4, 5], "stats": {"exists": 2, "inserted": 2, "no_username": 0, "reseeds": 0, "rooms": 4}, "success": [1, 6, 7, 8], "ts": "2026-07-12 05:49:58"}
+{"end_rank": 8, "event": "run_start", "seed": "fvgowsjlisvd4g", "ts": "2026-07-12 05:56:46"}
+{"avatar": [360, 896], "event": "rank_target", "pass_name": "pass1", "rank": 1, "target": [360, 896], "ts": "2026-07-12 05:57:26"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 1, "ts": "2026-07-12 05:57:28"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 1, "surface": "room", "ts": "2026-07-12 05:57:39", "username": ""}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 1, "reason": "live_row", "ts": "2026-07-12 05:57:39", "used": 1}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-12 05:58:05"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 2, "ts": "2026-07-12 05:58:06"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 2, "surface": "panel", "ts": "2026-07-12 05:58:13", "username": "user1329854939576"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:58:13"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:58:14"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:58:20", "username": "user1329854939576"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:58:22"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:58:23"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:58:28", "username": "user1329854939576"}
+{"budget": 6, "event": "board_lost_recover", "pass_name": "pass1", "rank": 3, "reason": "dup_panel", "ts": "2026-07-12 05:58:28", "used": 2}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-12 05:58:52"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-12 05:58:53"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-12 05:58:58", "username": "user1329854939576"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 05:58:58"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 05:58:59"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 4, "surface": "panel", "ts": "2026-07-12 05:59:10", "username": "user1329854939576"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-12 05:59:11"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 4, "ts": "2026-07-12 05:59:12"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 5, "target": [302, 1232], "ts": "2026-07-12 05:59:12"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 5, "ts": "2026-07-12 05:59:13"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 6, "target": [302, 1344], "ts": "2026-07-12 05:59:13"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 6, "ts": "2026-07-12 05:59:14"}
+{"avatar": [108, 880], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 880], "ts": "2026-07-12 05:59:17"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 7, "ts": "2026-07-12 05:59:18"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 7, "surface": "panel", "ts": "2026-07-12 05:59:23", "username": "user1329854939576"}
+{"avatar": [108, 880], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 880], "ts": "2026-07-12 05:59:24"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 7, "ts": "2026-07-12 05:59:25"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 7, "surface": "panel", "ts": "2026-07-12 05:59:33", "username": "maithuys139"}
+{"avatar": [108, 992], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 992], "ts": "2026-07-12 05:59:33"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-12 05:59:34"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "panel", "ts": "2026-07-12 05:59:52", "username": "nguyenthanhnhan200915"}
+{"event": "rank_target", "pass_name": "pass2", "rank": 1, "target": [360, 896], "ts": "2026-07-12 06:00:11"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass2", "rank": 1, "surface": "panel", "ts": "2026-07-12 06:00:16", "username": "maithuys139"}

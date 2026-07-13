@@ -1,0 +1,27 @@
+{
+  "seed_username": "",
+  "current_rank": 1,
+  "last_success_rank": 7,
+  "last_success_username": "htrangbg.98",
+  "ranking_date": "2026-07-11",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "failed_ranks": [
+    6,
+    8
+  ],
+  "live_ranks": [
+    7,
+    8
+  ]
+}

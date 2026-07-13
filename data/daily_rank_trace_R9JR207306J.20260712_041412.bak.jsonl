@@ -1,0 +1,77 @@
+{"end_rank": 15, "event": "run_start", "seed": "vanha_1626", "ts": "2026-07-11 22:31:52"}
+{"avatar": [360, 896], "event": "rank_target", "pass_name": "pass1", "rank": 1, "target": [360, 896], "ts": "2026-07-11 22:32:36"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 1, "ts": "2026-07-11 22:32:37"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 1, "surface": "panel", "ts": "2026-07-11 22:32:45", "username": "vanha_1626"}
+{"avatar": [129, 896], "event": "rank_target", "pass_name": "pass1", "rank": 2, "target": [129, 896], "ts": "2026-07-11 22:32:45"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 2, "ts": "2026-07-11 22:32:46"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 2, "surface": "panel", "ts": "2026-07-11 22:32:55", "username": "fvgowsjlisvd4g"}
+{"avatar": [583, 896], "event": "rank_target", "pass_name": "pass1", "rank": 3, "target": [583, 896], "ts": "2026-07-11 22:32:55"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 3, "ts": "2026-07-11 22:32:56"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 3, "surface": "panel", "ts": "2026-07-11 22:33:03", "username": "_diu.yu_6666"}
+{"avatar": [108, 1120], "event": "rank_target", "pass_name": "pass1", "rank": 4, "target": [302, 1120], "ts": "2026-07-11 22:33:03"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 4, "ts": "2026-07-11 22:33:04"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 5, "target": [302, 1232], "ts": "2026-07-11 22:33:04"}
+{"event": "rank_live_check", "is_live": true, "pass_name": "pass1", "rank": 5, "ts": "2026-07-11 22:33:05"}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 6, "target": [302, 1344], "ts": "2026-07-11 22:33:05"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 6, "ts": "2026-07-11 22:33:06"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 6, "surface": "panel", "ts": "2026-07-11 22:33:13", "username": "lina..9x"}
+{"avatar": [108, 992], "event": "rank_target", "pass_name": "pass1", "rank": 7, "target": [302, 992], "ts": "2026-07-11 22:33:15"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 7, "ts": "2026-07-11 22:33:16"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 7, "surface": "panel", "ts": "2026-07-11 22:33:22", "username": "gmzcy5"}
+{"avatar": [108, 1104], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 1104], "ts": "2026-07-11 22:33:22"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-11 22:33:24"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "panel", "ts": "2026-07-11 22:33:29", "username": "gmzcy5"}
+{"avatar": [108, 1104], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 1104], "ts": "2026-07-11 22:33:31"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-11 22:33:33"}
+{"anchor_rank": 1, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "room", "ts": "2026-07-11 22:33:50", "username": "vanha_1626"}
+{"avatar": [108, 1104], "event": "rank_target", "pass_name": "pass1", "rank": 8, "target": [302, 1104], "ts": "2026-07-11 22:33:51"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 8, "ts": "2026-07-11 22:33:53"}
+{"anchor_rank": 1, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 8, "surface": "room", "ts": "2026-07-11 22:34:12", "username": "vanha_1626"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 9, "target": [302, 1232], "ts": "2026-07-11 22:34:12"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 9, "ts": "2026-07-11 22:34:13"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 9, "surface": "panel", "ts": "2026-07-11 22:34:18", "username": "vanha_1626"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 9, "target": [302, 1232], "ts": "2026-07-11 22:34:20"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 9, "ts": "2026-07-11 22:34:21"}
+{"anchor_rank": 0, "duplicate": true, "event": "rank_result", "pass_name": "pass1", "rank": 9, "surface": "panel", "ts": "2026-07-11 22:34:26", "username": "vanha_1626"}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 9, "target": [302, 1232], "ts": "2026-07-11 22:34:28"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 9, "ts": "2026-07-11 22:34:30"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 9, "surface": "none", "ts": "2026-07-11 22:34:36", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 10, "retry": 0, "ts": "2026-07-11 22:34:36", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 10, "target": [302, 1344], "ts": "2026-07-11 22:34:36"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 10, "ts": "2026-07-11 22:34:38"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 10, "surface": "none", "ts": "2026-07-11 22:34:47", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 10, "retry": 1, "ts": "2026-07-11 22:34:47", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 10, "target": [302, 1344], "ts": "2026-07-11 22:34:47"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 10, "ts": "2026-07-11 22:34:49"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 10, "surface": "none", "ts": "2026-07-11 22:34:55", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 10, "retry": 2, "ts": "2026-07-11 22:34:55", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 10, "target": [302, 1344], "ts": "2026-07-11 22:34:55"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 10, "ts": "2026-07-11 22:34:56"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 10, "surface": "none", "ts": "2026-07-11 22:35:12", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 11, "retry": 0, "ts": "2026-07-11 22:35:12", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 11, "target": [302, 1232], "ts": "2026-07-11 22:35:13"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 11, "ts": "2026-07-11 22:35:14"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 11, "surface": "none", "ts": "2026-07-11 22:35:20", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 11, "retry": 1, "ts": "2026-07-11 22:35:20", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 11, "target": [302, 1232], "ts": "2026-07-11 22:35:20"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 11, "ts": "2026-07-11 22:35:21"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 11, "surface": "none", "ts": "2026-07-11 22:35:31", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 11, "retry": 2, "ts": "2026-07-11 22:35:31", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 11, "target": [302, 1232], "ts": "2026-07-11 22:35:31"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 11, "ts": "2026-07-11 22:35:32"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 11, "surface": "none", "ts": "2026-07-11 22:35:39", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 12, "retry": 0, "ts": "2026-07-11 22:35:39", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-11 22:35:39"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-11 22:35:41"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "none", "ts": "2026-07-11 22:35:48", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 12, "retry": 1, "ts": "2026-07-11 22:35:48", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-11 22:35:48"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-11 22:35:50"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "none", "ts": "2026-07-11 22:35:57", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 12, "retry": 2, "ts": "2026-07-11 22:35:57", "username": ""}
+{"avatar": [108, 1344], "event": "rank_target", "pass_name": "pass1", "rank": 12, "target": [302, 1344], "ts": "2026-07-11 22:35:57"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 12, "ts": "2026-07-11 22:35:59"}
+{"anchor_rank": 0, "duplicate": false, "event": "rank_result", "pass_name": "pass1", "rank": 12, "surface": "none", "ts": "2026-07-11 22:36:06", "username": ""}
+{"event": "rank_retry_or_fail", "pass_name": "pass1", "rank": 13, "retry": 0, "ts": "2026-07-11 22:36:06", "username": ""}
+{"avatar": [108, 1232], "event": "rank_target", "pass_name": "pass1", "rank": 13, "target": [302, 1232], "ts": "2026-07-11 22:36:08"}
+{"event": "rank_live_check", "is_live": false, "pass_name": "pass1", "rank": 13, "ts": "2026-07-11 22:36:10"}

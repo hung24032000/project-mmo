@@ -1,0 +1,18 @@
+{
+  "default_scan_rois": "chest_top_left,0%,2%,40%,12%",
+  "default_viewer_roi": "viewer_top_right,68%,2%,30%,7%",
+  "workers": {
+    "worker_1_d95ed9da": {
+      "scan_rois": "chest_top_left,0%,8%,28%,5%",
+      "viewer_roi": "viewer_top_right,88%,3%,10%,3%",
+      "popup_timer_roi": "popup_timer,69%,52%,12%,3%"
+    },
+    "worker_1_R9JR207306J": {
+      "scan_rois": "chest_top_left,0%,10%,40%,5%",
+      "viewer_roi": "viewer_top_right,80%,3%,18%,5%",
+      "popup_timer_roi": "popup_timer,49%,39%,18%,5%"
+    }
+  },
+  "default_popup_timer_roi": "popup_timer,48%,39%,24%,6%",
+  "devices": {}
+}

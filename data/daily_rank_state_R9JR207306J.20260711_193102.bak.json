@@ -1,0 +1,38 @@
+{
+  "seed_username": "fvgowsjlisvd4g",
+  "current_rank": 1,
+  "last_success_rank": 19,
+  "last_success_username": "abby._.o3o",
+  "ranking_date": "2026-07-11",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "failed_ranks": [
+    3,
+    20
+  ],
+  "live_ranks": [
+    3,
+    5,
+    14
+  ]
+}

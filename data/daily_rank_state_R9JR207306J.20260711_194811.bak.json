@@ -1,0 +1,49 @@
+{
+  "seed_username": "fvgowsjlisvd4g",
+  "current_rank": 26,
+  "last_success_rank": 3,
+  "last_success_username": "pnhung10_",
+  "ranking_date": "2026-07-11",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    23,
+    25,
+    28,
+    29,
+    30
+  ],
+  "failed_ranks": [
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    27
+  ],
+  "live_ranks": [
+    3,
+    19,
+    26
+  ]
+}

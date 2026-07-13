@@ -1,0 +1,29 @@
+{
+  "seed_username": "vanha_1626",
+  "current_rank": 13,
+  "last_success_rank": 7,
+  "last_success_username": "gmzcy5",
+  "ranking_date": "2026-07-11",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    2,
+    3,
+    6,
+    7
+  ],
+  "failed_ranks": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "live_ranks": [
+    4,
+    5
+  ]
+}

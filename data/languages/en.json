@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "name": "English",
+  "live_ended": [
+    "live has ended",
+    "live ended",
+    "this live has ended",
+    "this livestream has ended"
+  ],
+  "reward_units": [
+    "coin",
+    "coins",
+    "point",
+    "points"
+  ],
+  "reward_keywords": [
+    "chest",
+    "bag",
+    "gift",
+    "reward",
+    "total",
+    "treasure"
+  ],
+  "slot_keywords": [
+    "winner",
+    "winners",
+    "slots",
+    "people",
+    "person",
+    "persons",
+    "prizes"
+  ],
+  "participants_keywords": [
+    "participants",
+    "participant",
+    "joined",
+    "people joined",
+    "entered"
+  ],
+  "viewer_keywords": [
+    "viewers",
+    "viewer",
+    "watching",
+    "views",
+    "people watching"
+  ],
+  "countdown_minute_words": [
+    "min",
+    "minute",
+    "minutes"
+  ],
+  "countdown_second_words": [
+    "sec",
+    "second",
+    "seconds"
+  ]
+}

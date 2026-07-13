@@ -1,0 +1,26 @@
+{
+  "seed_username": "_diu.yu_6666",
+  "current_rank": 1,
+  "last_success_rank": 2,
+  "last_success_username": "_diu.yu_6666",
+  "ranking_date": "2026-07-11",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "failed_ranks": [
+    5,
+    6
+  ],
+  "live_ranks": [
+    2,
+    5,
+    6
+  ]
+}

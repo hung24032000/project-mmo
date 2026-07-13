@@ -1,0 +1,32 @@
+{
+  "seed_username": "thch.chi.ff287",
+  "current_rank": 15,
+  "last_success_rank": 14,
+  "last_success_username": "gianganh.99",
+  "ranking_date": "2026-07-12",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    14
+  ],
+  "failed_ranks": [
+    12,
+    13,
+    15
+  ],
+  "live_ranks": [
+    2,
+    7
+  ]
+}

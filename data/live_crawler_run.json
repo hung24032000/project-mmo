@@ -1,0 +1,11 @@
+{
+  "running": false,
+  "pid": 7432,
+  "mode": "daily_ranking",
+  "seed": "fvgowsjlisvd4g",
+  "device": "R9JR207306J",
+  "max_rooms": 20,
+  "started_at": "2026-07-11T19:24:34.527873",
+  "finished": true,
+  "note": "stale pid 7432 dead; cleared 2026-07-12"
+}

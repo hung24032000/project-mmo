@@ -1,0 +1,3 @@
+PID=26092
+OUT=data\popular_v2_no_back_none_20260712_073858.out.log
+ERR=data\popular_v2_no_back_none_20260712_073858.err.log

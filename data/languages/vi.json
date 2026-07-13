@@ -1,0 +1,60 @@
+{
+  "language": "vi",
+  "name": "Tiếng Việt",
+  "live_ended": [
+    "phiên live đã kết thúc",
+    "phien live da ket thuc",
+    "live đã kết thúc",
+    "live da ket thuc"
+  ],
+  "reward_units": [
+    "xu",
+    "điểm",
+    "diem"
+  ],
+  "reward_keywords": [
+    "rương",
+    "ruong",
+    "túi",
+    "tui",
+    "tổng",
+    "tong",
+    "quà",
+    "qua"
+  ],
+  "slot_keywords": [
+    "người nhận",
+    "nguoi nhan",
+    "người ăn",
+    "nguoi an",
+    "suất",
+    "suat",
+    "phần",
+    "phan",
+    "người",
+    "nguoi"
+  ],
+  "participants_keywords": [
+    "người đã tham gia",
+    "nguoi da tham gia",
+    "đã tham gia",
+    "da tham gia",
+    "tham gia"
+  ],
+  "viewer_keywords": [
+    "người xem",
+    "nguoi xem",
+    "đang xem",
+    "dang xem",
+    "lượt xem",
+    "luot xem"
+  ],
+  "countdown_minute_words": [
+    "phút",
+    "phut"
+  ],
+  "countdown_second_words": [
+    "giây",
+    "giay"
+  ]
+}

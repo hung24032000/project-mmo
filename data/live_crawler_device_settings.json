@@ -1,0 +1,101 @@
+{
+  "default": {
+    "verify_timeout_seconds": 8.0,
+    "verify_poll_seconds": 0.8,
+    "swipe_attempts": [
+      {
+        "start_y_percent": 72,
+        "end_y_percent": 25,
+        "duration_ms": 350
+      },
+      {
+        "start_y_percent": 82,
+        "end_y_percent": 15,
+        "duration_ms": 500
+      },
+      {
+        "start_y_percent": 75,
+        "end_y_percent": 20,
+        "duration_ms": 220
+      }
+    ]
+  },
+  "devices": {
+    "R9JR207306J": {
+      "verify_timeout_seconds": 7.0,
+      "verify_poll_seconds": 0.7,
+      "swipe_attempts": [
+        {
+          "start_y_percent": 72,
+          "end_y_percent": 25,
+          "duration_ms": 350
+        },
+        {
+          "start_y_percent": 84,
+          "end_y_percent": 14,
+          "duration_ms": 520
+        },
+        {
+          "start_y_percent": 76,
+          "end_y_percent": 18,
+          "duration_ms": 220
+        }
+      ],
+      "ranking": {
+        "row_x_percent": 42,
+        "podium": [[50, 56], [18, 56], [81, 56]],
+        "first_row_y_percents": [70, 77, 84],
+        "row_y_percents": [55, 62, 69, 77, 84],
+        "clear_scroll_start_y_percent": 86,
+        "clear_scroll_end_y_percent": 60,
+        "clear_scroll_duration_ms": 650,
+        "scroll_start_y_percent": 82,
+        "scroll_end_y_percent": 52,
+        "scroll_duration_ms": 500,
+        "row_area_top_y_percent": 55,
+        "row_area_bottom_y_percent": 86,
+        "scroll_rank_step": 2,
+        "row_scroll_duration_ms": 420,
+        "top_scroll_start_y_percent": 42,
+        "top_scroll_end_y_percent": 84,
+        "top_scroll_duration_ms": 650,
+        "max_top_scrolls": 24,
+        "visible_rows": 5,
+        "fallback_pill_x_percent": 18,
+        "fallback_pill_y_percent": 10,
+        "daily_top_tab_x_percent": 27,
+        "daily_top_tab_y_percent": 36,
+        "daily_top_tab_wait_seconds": 0.8,
+        "daily_chip_x_percent": 26,
+        "daily_chip_y_percent": 42.5,
+        "daily_chip_wait_seconds": 1.5,
+        "sticky_host_row_x_percent": 42,
+        "sticky_host_row_y_percent": 92,
+        "sticky_host_row_wait_seconds": 2.0,
+        "post_podium_visible_start": 7,
+        "max_rank_retry": 2,
+        "panel_open_wait_seconds": 3.0,
+        "profile_wait_seconds": 2.2,
+        "max_scrolls": 8,
+        "stop_after_no_unique_batches": 2,
+        "max_feed_rooms_tried": 8,
+        "process_live_pass2": true,
+        "board_signature": {
+          "enabled": true,
+          "roi_x_percent": 6,
+          "roi_y_percent": 40,
+          "roi_w_percent": 88,
+          "roi_h_percent": 8,
+          "expected_rgb": [245, 245, 245],
+          "color_tolerance": 26,
+          "min_match_ratio": 0.35,
+          "use_variance": false,
+          "max_variance": 3500.0,
+          "sample_step": 4,
+          "verify_attempts": 2,
+          "verify_wait_seconds": 1.0
+        }
+      }
+    }
+  }
+}

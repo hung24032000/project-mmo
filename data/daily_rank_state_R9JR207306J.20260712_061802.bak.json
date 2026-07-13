@@ -1,0 +1,25 @@
+{
+  "seed_username": "fvgowsjlisvd4g",
+  "current_rank": 1,
+  "last_success_rank": 8,
+  "last_success_username": "nguyenthanhnhan200915",
+  "ranking_date": "2026-07-12",
+  "ranking_type": "daily",
+  "current_screen": "DAILY_RANK_PANEL",
+  "recovery_rank": null,
+  "retry_count": 0,
+  "collected_ranks": [
+    2,
+    7,
+    8
+  ],
+  "failed_ranks": [
+    3
+  ],
+  "live_ranks": [
+    1,
+    4,
+    5,
+    6
+  ]
+}
